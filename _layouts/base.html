@@ -1,0 +1,26 @@
+{%- if page.collection == "jours" -%}{%- assign r = "../" -%}{%- else -%}{%- assign r = "" -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ r }}assets/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>Я</text></svg>">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="{{ r }}index.html"><span>Я</span> {{ site.title }}</a>
+    <nav>
+      <a href="{{ r }}index.html#jours">Les jours</a>
+      <a href="{{ r }}ressources.html">Ressources</a>
+      <a href="{{ r }}prompt-claude.html">Mot du jour</a>
+    </nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer>Сделано с любовью · Fait avec amour</footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+---
+layout: base
+---
+<section class="accueil">
+  <h1>Привет ! <span>Bienvenue</span></h1>
+  <p>Chaque jour : une petite vidéo de 2-3 minutes et une fiche à imprimer. On commence par l'alphabet, puis le corps, la maison, la table… et les mots doux 💕</p>
+  <p class="conseil">Le conseil : un jour à la fois. Regarde la vidéo, lis la fiche à voix haute, fais les exercices. Et utilise les mots avec moi !</p>
+</section>
+
+<h2 id="jours">Les jours</h2>
+<div class="grille">
+{%- assign jours = site.jours | sort: "jour" -%}
+{%- for j in jours -%}
+  <a class="carte" href="{{ j.url | remove_first: '/' }}">
+    <span class="num">День {{ j.jour }}</span>
+    <span class="emoji">{{ j.emoji }}</span>
+    <strong>{{ j.title }}</strong>
+    <small>{{ j.resume }}</small>
+  </a>
+{%- endfor -%}
+</div>
+
+<h2>Bonus</h2>
+<div class="grille">
+  <a class="carte bonus" href="prompt-claude.html"><span class="emoji">🤖</span><strong>Le mot du jour avec Claude</strong><small>Un prompt à copier pour recevoir un mot russe chaque matin.</small></a>
+  <a class="carte bonus" href="ressources.html"><span class="emoji">📺</span><strong>Ressources</strong><small>Chaînes YouTube pour francophones, clavier russe, astuces.</small></a>
+</div>

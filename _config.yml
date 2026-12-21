@@ -1,0 +1,15 @@
+# Réglages du site. On peut changer le titre et la description.
+title: "Le russe, jour après jour"
+description: "Petites leçons de russe en vidéo, avec une fiche à imprimer pour chaque jour."
+lang: fr
+markdown: kramdown
+collections:
+  jours:
+    output: true
+    permalink: /:collection/:name.html
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: "", type: jours }
+    values: { layout: jour }
+exclude: [README.md, MODELE-jour.md]

@@ -1,0 +1,32 @@
+---
+layout: base
+---
+{%- assign jours = site.jours | sort: "jour" -%}
+<article class="texte fiche">
+  <p class="surtitre">Jour {{ page.jour }}{% if page.duree %} · vidéo {{ page.duree }}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.resume %}<p class="resume">{{ page.resume }}</p>{% endif %}
+
+  <div class="video">
+  {% if page.video and page.video != "" %}
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ page.video }}" title="Vidéo du jour {{ page.jour }}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  {% else %}
+    <div class="video-vide">🎬 La vidéo arrive bientôt.<br><small>En attendant, la fiche est déjà là.</small></div>
+  {% endif %}
+  </div>
+
+  <button class="imprimer" onclick="window.print()">🖨️ Imprimer la fiche</button>
+
+{{ content }}
+
+  <nav class="suite">
+  {%- for j in jours -%}
+    {%- if j.jour == page.jour -%}
+      {%- assign i = forloop.index0 -%}
+      {%- if i > 0 -%}{%- assign p = i | minus: 1 -%}{%- assign prev = jours[p] -%}<a href="{{ prev.url | split: '/' | last }}">← Jour {{ prev.jour }}</a>{%- endif -%}
+      <a href="../index.html#jours">Tous les jours</a>
+      {%- assign n = i | plus: 1 -%}{%- if jours[n] -%}<a href="{{ jours[n].url | split: '/' | last }}">Jour {{ jours[n].jour }} →</a>{%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  </nav>
+</article>
