@@ -5,6 +5,7 @@ emoji: "🐰"
 resume: "Comment appeler la fille qui te plaît : зайка, котёнок, солнышко…"
 duree: "3 min"
 video: ""
+video_fichier: "videos/jour-06.mp4"
 ---
 
 ## L'idée du jour
