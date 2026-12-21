@@ -24,3 +24,6 @@
 1. Загрузи ролик на YouTube с доступом **«По ссылке»** (Unlisted).
 2. Из ссылки `https://youtu.be/AbC123xyz` или `https://www.youtube.com/watch?v=AbC123xyz` возьми ID: `AbC123xyz`.
 3. В файле дня впиши `video: "AbC123xyz"`. **Commit changes**.
+
+## Видео прямо на сайте (без YouTube)
+Файл `.mp4` до 100 МБ кладётся в папку `videos/`, а в шапке дня пишется `video_fichier: "videos/jour-04.mp4"`. Если указано и `video_fichier`, и `video`, показывается файл.

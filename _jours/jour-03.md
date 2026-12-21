@@ -5,6 +5,7 @@ emoji: "🐻"
 resume: "Les 11 dernières lettres : ж, ш, щ, ы… et tu sais tout lire !"
 duree: "3 min"
 video: ""
+video_fichier: "videos/jour-03.mp4"
 ---
 
 ## L'idée du jour

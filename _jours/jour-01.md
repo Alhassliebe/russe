@@ -5,6 +5,7 @@ emoji: "🔤"
 resume: "12 lettres que tu connais déjà… ou que tu crois connaître."
 duree: "3 min"
 video: ""
+video_fichier: "videos/jour-01.mp4"
 ---
 
 ## L'idée du jour

@@ -5,6 +5,7 @@ emoji: "✍️"
 resume: "10 lettres nouvelles mais faciles, souvent venues du grec."
 duree: "3 min"
 video: ""
+video_fichier: "videos/jour-02.mp4"
 ---
 
 ## L'idée du jour
