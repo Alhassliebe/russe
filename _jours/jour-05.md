@@ -5,6 +5,7 @@ emoji: "🙆"
 resume: "Bras, mains, jambes, dos, cœur… avec un petit jeu."
 duree: "3 min"
 video: ""
+video_fichier: "videos/jour-05.mp4"
 ---
 
 ## L'idée du jour
