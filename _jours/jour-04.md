@@ -5,6 +5,7 @@ emoji: "👀"
 resume: "Yeux, nez, bouche, cheveux… et « j'ai mal à la tête »."
 duree: "3 min"
 video: ""
+video_fichier: "videos/jour-04.mp4"
 ---
 
 ## L'idée du jour
