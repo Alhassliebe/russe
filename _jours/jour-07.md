@@ -5,6 +5,7 @@ emoji: "☕"
 resume: "Proposer un café, commander, faire un compliment, dire au revoir."
 duree: "3 min"
 video: ""
+video_fichier: "videos/jour-07.mp4"
 ---
 
 ## L'idée du jour
