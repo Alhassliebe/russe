@@ -63,8 +63,6 @@ Tu connais les mots doux. Maintenant, un **rendez-vous entier en russe** : de l'
 
 **B. Traduis :** Tu es magnifique. · Un café pour moi. · À nous !
 
-**C. Défi :** commande en russe au prochain café (même si le serveur ne comprend pas 😄, moi je comprendrai).
-
 <details markdown="1">
 <summary>Réponses</summary>
 
